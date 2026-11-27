@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | JalRakshak</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <script defer src="/js/app.js"></script>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <a class="brand" href="/">
+            💧 JalRakshak
+        </a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/report.html">New Report</a>
+            <a href="/admin.html">Admin</a>
+
+            <a href="#" onclick="logout(); return false;">
+                Logout
+            </a>
+        </nav>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main>
+        <section class="card">
+
+            <h1>My Reports</h1>
+
+            <!-- Message Section -->
+            <div
+                id="message"
+                class="message"
+                role="status">
+            </div>
+
+            <!-- Reports Table -->
+            <div style="overflow-x: auto;">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="reports-body">
+                        <tr>
+                            <td colspan="4">
+                                Loading...
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>

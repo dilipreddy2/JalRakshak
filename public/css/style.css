@@ -1,0 +1,220 @@
+
+/* ==========================================
+   JalRakshak - Main Stylesheet
+   ========================================== */
+
+/* Global Styles */
+
+:root {
+    font-family: Inter, system-ui, Arial, sans-serif;
+    color: #16312d;
+    background: #f4f8f6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+/* ==========================================
+   Header and Navigation
+   ========================================== */
+
+header {
+    background: #075e54;
+    color: white;
+    padding: 16px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ==========================================
+   Main Content
+   ========================================== */
+
+main {
+    width: min(1050px, 92%);
+    margin: 32px auto;
+}
+
+.hero {
+    background: linear-gradient(120deg, #d9f3e8, #eef8f3);
+    padding: 34px;
+    border-radius: 18px;
+}
+
+h1 {
+    margin-top: 0;
+    color: #075e54;
+}
+
+/* ==========================================
+   Cards and Forms
+   ========================================== */
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 5px 22px #1231;
+    margin: 18px 0;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+    max-width: 620px;
+}
+
+label {
+    font-weight: 650;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b7ccc5;
+    border-radius: 8px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 110px;
+}
+
+/* ==========================================
+   Buttons
+   ========================================== */
+
+button,
+.btn {
+    background: #087e6b;
+    color: white;
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 18px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover,
+.btn:hover {
+    background: #055c50;
+}
+
+/* ==========================================
+   Messages and Text
+   ========================================== */
+
+.muted {
+    color: #58716a;
+}
+
+.message {
+    padding: 12px;
+    border-radius: 8px;
+    background: #e8f5ef;
+    margin: 12px 0;
+}
+
+/* ==========================================
+   Tables
+   ========================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 11px;
+    border-bottom: 1px solid #dce8e3;
+    vertical-align: top;
+}
+
+.status {
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+/* ==========================================
+   Grid Layout
+   ========================================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 14px;
+}
+
+/* ==========================================
+   Footer
+   ========================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #58716a;
+}
+
+/* ==========================================
+   Responsive Design
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    header {
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+
+    .hero {
+        padding: 22px;
+    }
+
+    table {
+        font-size: 0.88rem;
+    }
+}

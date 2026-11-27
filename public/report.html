@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Leak | JalRakshak</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <script defer src="/js/app.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <a class="brand" href="/">💧 JalRakshak</a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/dashboard.html">Dashboard</a>
+            <a href="/login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+
+            <h1>Report water leakage</h1>
+
+            <p class="muted">
+                Sign in before submitting a report.
+            </p>
+
+            <div
+                id="message"
+                class="message"
+                role="status">
+            </div>
+
+            <form id="report-form">
+
+                <label>
+                    Report title
+                    <input
+                        name="title"
+                        required
+                        maxlength="120"
+                    >
+                </label>
+
+                <label>
+                    Category
+                    <select name="category" required>
+                        <option value="">Choose category</option>
+                        <option>Pipeline leakage</option>
+                        <option>Overflowing tank</option>
+                        <option>Public tap wastage</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+
+                <label>
+                    Description
+                    <textarea
+                        name="description"
+                        required>
+                    </textarea>
+                </label>
+
+                <label>
+                    Latitude (optional)
+                    <input
+                        id="latitude"
+                        name="latitude"
+                        type="number"
+                        step="any"
+                    >
+                </label>
+
+                <label>
+                    Longitude (optional)
+                    <input
+                        id="longitude"
+                        name="longitude"
+                        type="number"
+                        step="any"
+                    >
+                </label>
+
+                <button type="button" id="get-location">
+                    Use my location
+                </button>
+
+                <button type="submit">
+                    Submit report
+                </button>
+
+            </form>
+
+        </section>
+    </main>
+
+</body>
+</html>
